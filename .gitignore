@@ -1,0 +1,16 @@
+# Lost-sock entry: keep the repo to the entry alone.
+# The downloaded competition kit (8 MB) and its headers stay local.
+kit/
+kit.tar.gz
+kit-headers.txt
+# Python bytecode and caches
+__pycache__/
+*.pyc
+*.pyo
+# Local grader output and scratch
+/output/
+out/
+*.log
+# OS noise
+.DS_Store
+Thumbs.db
